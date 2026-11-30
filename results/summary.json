@@ -1,0 +1,182 @@
+{
+  "dataset": "PhysioNet EEGMMIDB v1.0.0",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "runs": [
+    4,
+    8,
+    12
+  ],
+  "shape": [
+    4918,
+    64,
+    161
+  ],
+  "event_labels": {
+    "T1": "left",
+    "T2": "right"
+  },
+  "preprocessing": {
+    "band_hz": [
+      7.0,
+      30.0
+    ],
+    "epoch_seconds": [
+      1.0,
+      2.0
+    ],
+    "reference": "average",
+    "sampling_hz": 160.0,
+    "resampling": "polyphase with aligned events"
+  },
+  "classifier": {
+    "csp_components": 4,
+    "csp_reg": 0.1,
+    "cross_csp_rank_rule": "CAR rank if a training run spans the subspace; otherwise inferred",
+    "model": "LDA"
+  },
+  "within_mean": 0.5740146109412163,
+  "cross_mean": 0.568361365953109,
+  "cross_minus_within_mean": -0.005653244988107381,
+  "confusion_label_order": [
+    "left",
+    "right"
+  ],
+  "within_confusion": [
+    [
+      1415,
+      1065
+    ],
+    [
+      1031,
+      1407
+    ]
+  ],
+  "cross_confusion": [
+    [
+      1406,
+      1074
+    ],
+    [
+      1056,
+      1382
+    ]
+  ],
+  "versions": {
+    "python": "3.12.14",
+    "mne": "1.13.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}
